@@ -1,0 +1,8 @@
+IF DB_ID(N'CollabSpaceDB') IS NULL
+BEGIN
+    CREATE DATABASE CollabSpaceDB;
+END;
+GO
+
+USE CollabSpaceDB;
+GO
